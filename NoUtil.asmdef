@@ -12,6 +12,17 @@
     "precompiledReferences": [],
     "autoReferenced": true,
     "defineConstraints": [],
-    "versionDefines": [],
+    "versionDefines": [
+        {
+            "name": "jillejr.newtonsoft.json-for-unity",
+            "expression": "0.0.1",
+            "define": "NOUTIL_NEWTONSOFT"
+        },
+        {
+            "name": "com.unity.nuget.newtonsoft-json",
+            "expression": "0.0.1",
+            "define": "NOUTIL_NEWTONSOFT"
+        }
+    ],
     "noEngineReferences": false
 }
